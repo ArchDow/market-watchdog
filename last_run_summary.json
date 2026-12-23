@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T02:52:26.727304+00:00",
-  "candidates_total": 28,
-  "new_after_dedup": 23,
-  "push_ok": 23,
+  "generated_at": "2026-12-23T09:16:42.759886+00:00",
+  "candidates_total": 29,
+  "new_after_dedup": 26,
+  "push_ok": 26,
   "push_fail": 0,
   "sources": [
     "sources.sec_edgar",
